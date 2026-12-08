@@ -1,0 +1,28 @@
+body {
+    margin: 0px;
+}
+header {
+    background-color: #038bf3;
+    padding: 100px;
+    text-align: center;
+}
+main {
+    background-color: #04e9f5;
+    height: 100vh;
+}
+footer {
+    background-color: #fffefe;
+    height: 50px;
+}
+
+nav {
+    text-align: right;
+}
+li {
+    list-style: none;
+    display: inline;
+    margin-left: 40px;
+}
+.conpyright {
+    text-align: center;
+}
